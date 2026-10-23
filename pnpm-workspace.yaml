@@ -1,14 +1,14 @@
 packages:
-  - 'apps/*'
-  - 'packages/*'
+  - "apps/*"
+  - "packages/*"
 
 allowBuilds:
-  '@swc/core': true
+  "@swc/core": true
   sharp: true
 
 minimumReleaseAgeExclude:
-  - '@types/react-dom@19.2.4'
-  - '@types/react@19.2.18'
+  - "@types/react-dom@19.2.4"
+  - "@types/react@19.2.18"
 
 overrides:
   sharp: ^0.35.3
